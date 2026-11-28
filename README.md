@@ -20,19 +20,14 @@
 
 <br>
 
-<div align="center">
-
-computer science student @ UFSCar
-linux ricing enthusiast, occasional gamedev
-interested in systems, infrastructure & cloud
-
-</div>
+computer science student <br> 
+founder of [Harpy Shell](https://github.com/Harpy-Shell) <br>
+linux ricing enthusiast, occasional gamedev <br>
+interested in systems, infrastructure & cloud <br>
 
 <br>
 
 <img src="assets/titles/toolbox.svg" alt="02 / toolbox" width="100%">
-
-<br>
 
 <div align="center">
 
@@ -44,11 +39,10 @@ interested in systems, infrastructure & cloud
 <img src="https://img.shields.io/badge/Arch_Linux-17121F?style=for-the-badge&logo=archlinux&logoColor=B58AFF">
 <img src="https://img.shields.io/badge/Bash-17121F?style=for-the-badge&logo=gnubash&logoColor=B58AFF">
 <img src="https://img.shields.io/badge/Git-17121F?style=for-the-badge&logo=git&logoColor=B58AFF">
-<img src="https://img.shields.io/badge/Docker-17121F?style=for-the-badge&logo=docker&logoColor=B58AFF">
-<img src="https://img.shields.io/badge/Terraform-17121F?style=for-the-badge&logo=terraform&logoColor=B58AFF">
 
 </div>
 
+<br>
 
 ✦ **languages**  
 `C` `C++` `Python` `Java` `SQL`
@@ -62,7 +56,7 @@ interested in systems, infrastructure & cloud
 ✦ **exploring**  
 `Docker` `Terraform`
 
-
+<br>
 
 <img src="assets/titles/projects.svg" alt="03 / projects" width="100%">
 
