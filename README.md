@@ -96,7 +96,7 @@ interested in systems, infrastructure & cloud <br>
 
 <br>
 
-<sub>under construction.</sub>
+<sub>i'm migrating accounts and will soon update this section.</sub>
 
 </details>
 
@@ -105,7 +105,7 @@ interested in systems, infrastructure & cloud <br>
 
 <br>
 
-<sub>under construction.</sub>
+<sub>i'm migrating accounts and will soon update this section.</sub>
 
 </details>
 
